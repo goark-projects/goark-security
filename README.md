@@ -9,7 +9,7 @@ Goark Security 是 Goark 生态的安全模块，目标是提供认证、授权�
 ## 模块路径
 
 ```text
-module github.com/goark-projects/goark-security
+module goark.dev/security
 ```
 
 ## 规划边界

@@ -4,7 +4,7 @@
 
 保持安全基础库定位：所有默认行为必须失败关闭，公开 API 需要明确威胁模型、密钥生命周期和审计边界。
 
-- Module path: `github.com/goark-projects/goark-security`.
+- Module path: `goark.dev/security`.
 - Keep this repository Go-native: explicit APIs, deterministic setup, small runtime contracts, and testable adapters.
 - Do not import Java/Spring runtime scanning, reflection-heavy proxy models, or broad framework behavior unless a written design explicitly justifies it.
 - Use UTF-8 and LF for all generated files. Go comments must be concise standard Simplified Chinese.

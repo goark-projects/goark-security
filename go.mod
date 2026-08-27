@@ -1,3 +1,3 @@
-module github.com/goark-projects/goark-security
+module goark.dev/security
 
 go 1.25
